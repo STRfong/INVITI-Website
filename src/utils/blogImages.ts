@@ -14,6 +14,8 @@ import blogUpdate4 from '../assets/Blog/img/blog_update4.webp';
 import blogUpdate5 from '../assets/Blog/img/blog_update5.webp';
 import blogUpdate6 from '../assets/Blog/img/blog_update6.webp';
 import blogUpdate7 from '../assets/Blog/img/blog_update7.webp';
+import blogUpdate8 from '../assets/Blog/img/blog_update8.webp';
+import blogUpdate9 from '../assets/Blog/img/blog_update9.webp';
 
 const IMAGE_BY_TITLE: Array<[string, string]> = [
   ['邀請說帖', blogUpdate1],
@@ -23,6 +25,8 @@ const IMAGE_BY_TITLE: Array<[string, string]> = [
   ['邀請表單欄位設定', blogUpdate5],
   ['是否開車前往', blogUpdate6],
   ['貴賓名單欄位選項', blogUpdate7],
+  ['信件模板新版型', blogUpdate8],
+  ['出席名單報到欄位', blogUpdate9],
 ];
 
 const FALLBACK_IMAGES = [blog1, blog2, blog3, blog4, blog5, blog6, blog7, blog1];
