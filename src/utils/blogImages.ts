@@ -21,7 +21,7 @@ const IMAGE_BY_TITLE: Array<[string, string]> = [
   ['邀請說帖', blogUpdate1],
   ['引導式教學', blogUpdate2],
   ['場次表單開關', blogUpdate3],
-  ['貴賓自助調整出席', blogUpdate4],
+  ['貴賓自行調整出席', blogUpdate4],
   ['邀請表單欄位設定', blogUpdate5],
   ['是否開車前往', blogUpdate6],
   ['貴賓名單欄位選項', blogUpdate7],
